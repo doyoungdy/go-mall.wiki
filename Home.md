@@ -19,13 +19,15 @@
 代码基于[git](https://github.com/doyoungdy/go-mall)进行管理
 ## 版本管理
 通过[issues](https://github.com/doyoungdy/go-mall/issues)发布开发的功能或特征，每一个功能或特征的迭代周期为2周。
+## 技术集成
+通过Jenkins
 
 # 技术框架
 基于前后端分离的框架实现方式。因为本人对前端技术不熟悉，只能套用公司及网上开源的已有雏形的框架。
 
 ## 前端
 差不多就是H5的那套技术啦。^_^!
-http://element.eleme.io/
+https://element.eleme.io/
 
 ## 后端
 springboot
